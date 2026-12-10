@@ -1,4 +1,4 @@
-# Natiam Picoretti
+# Natiam Gabriel
 
 AI Engineer e desenvolvedor full-stack em Cariacica (ES). Curso Engenharia de Produção no Ifes e Análise e Desenvolvimento de Sistemas na Uninter.
 
