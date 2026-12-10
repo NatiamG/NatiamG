@@ -20,7 +20,21 @@ Os projetos abaixo são privados ou foram entregues sob NDA, por isso o código 
 
 ## Ferramentas
 
-TypeScript, Node.js, Python, Next.js, React, Hono, FastAPI, PostgreSQL, pgvector, Prisma, Supabase, Redis, Docker, AWS, n8n, MCP, OpenAI e Anthropic.
+**IA e LLM:** agentes com tool-use, multiagente, RAG híbrido, pgvector, embeddings, visão sobre PDF, evals de LLM, Whisper, ElevenLabs, OpenAI, Anthropic, MCP, CrewAI.
+
+**Machine learning e dados:** Python, pandas, NumPy, Matplotlib, scikit-learn, XGBoost, SHAP, Jupyter.
+
+**Backend:** TypeScript, Node.js, Python, Hono, FastAPI, Prisma, PostgreSQL com RLS, Supabase, Convex, Redis.
+
+**Front-end:** Next.js, React, Vite, Tailwind, shadcn/ui, Three.js, ECharts.
+
+**Automação e integração:** RPA, n8n, filas de job (BullMQ, Valkey), ERP, CRM, Pix e gateways de pagamento, WhatsApp (Z-API), OAuth 2.1 com PKCE, OpenAPI.
+
+**Cloud e DevOps:** AWS (EC2, ECS, SSM), Docker, Coolify, Nginx, CI/CD, Prometheus.
+
+**Arquitetura e qualidade:** multi-tenant, RBAC, autenticação JWT, trilha de auditoria, isolated-vm, TDD, modelagem de domínio.
+
+**Processos:** BPM, BPMN 2.0, Bizagi, Lean, PCP, POP, levantamento de requisitos.
 
 ## Contato
 
